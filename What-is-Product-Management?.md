@@ -1,5 +1,5 @@
 ## The Short Version
-**Our job is to drive value for customers through continuous** **invention**.
+To drive value for customers through continuous invention.
 
 ## The Long Version
 In some ways, Product Management has been pulled too far into the business side of the org, and we’ve forgotten that at its heart, the job is about *invention*. In other ways, you could argue that PM’s aren’t entrenched *enough* in the business side of SaaS.
@@ -15,6 +15,9 @@ We can grow profits without having to deteriorate the experience for our users. 
 As PM’s, we should be focused on facilitating the process around how we *invent* to ensure we’re building the right things for both the user, and the business. We should be constantly thinking about how to accelerate invention in ethical and responsible ways. 
 
 The framework to drive business growth via invention is simple:
+
+![CleanShot 2024-01-30 at 13 00 44](https://github.com/mattyJmoss/crispy-robot/assets/43228028/8ce67c2f-897c-4d65-8eab-57c4bc3e9181)
+
 * Customer value is at the heart of business growth
 * Invention is at the heart of customer value
 * Observation is at the heart of invention
