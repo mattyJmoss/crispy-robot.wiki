@@ -16,7 +16,8 @@ As PM’s, we should be focused on facilitating the process around how we *inven
 
 The framework to drive business growth via invention is simple:
 
-![CleanShot 2024-01-30 at 13 00 44](https://github.com/mattyJmoss/crispy-robot/assets/43228028/8ce67c2f-897c-4d65-8eab-57c4bc3e9181)
+
+![CleanShot 2024-01-30 at 15 21 36](https://github.com/mattyJmoss/crispy-robot/assets/43228028/0d60f9c0-005a-4248-8ed0-b4a517d4a162)
 
 * Customer value is at the heart of business growth
 * Invention is at the heart of customer value
